@@ -1,0 +1,9 @@
+name = "cloudflare-pages-deployer-mcp"
+main = "src/index.js"
+compatibility_date = "2026-11-28"
+
+[vars]
+# Set the account ID as a variable or configure it in the dashboard.
+# CLOUDFLARE_ACCOUNT_ID = "your-account-id"
+
+# Store CLOUDFLARE_API_TOKEN as a Worker secret, not a plain variable.
